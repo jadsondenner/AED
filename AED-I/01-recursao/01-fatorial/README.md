@@ -1,5 +1,7 @@
 # Fatorial
 
+[Material de estudo: entendendo o fatorial e a implementacao recursiva](ESTUDO.md)
+
 ## Enunciado
 
 Leia um numero inteiro nao negativo `n` e calcule seu fatorial usando recursao.
