@@ -4,8 +4,8 @@ Repositório pessoal para praticar implementação de algoritmos e estruturas de
 
 ## Organizacao
 
-- `AED-I/`: estruturas e algoritmos fundamentais vistos no primeiro semestre.
-- `AED-II/`: estruturas e algoritmos mais avancados vistos no segundo semestre.
+- `AED-I/`: estruturas e algoritmos fundamentais vistos no segundo semestre.
+- `AED-II/`: estruturas e algoritmos mais avancados vistos no terceiro semestre.
 - `templates/exercicio-c/`: modelo para criar um novo exercicio.
 
 ## Como trabalhar em um exercicio
