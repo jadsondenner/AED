@@ -1,24 +1,48 @@
 # LP - Logica de Programacao
 
-Espaco para estudar Logica de Programacao na ordem da faculdade: primeiro
-entender e descrever a solucao, depois praticar sua implementacao em C.
+Espaco para estudar Logica de Programacao na ordem da faculdade. Antes de
+escrever codigo em C, vamos entender o problema e descrever a solucao.
 
 Depois de LP, os estudos seguem para `AED-I/` e `AED-II/`, com foco em
 algoritmos e estruturas de dados.
 
-## Trilha de estudos
+## Como pensar em um problema
 
-1. [Logica de Programacao](01-logica-de-programacao/): entender o problema,
-   entradas, saidas, passos e testes antes de programar.
-2. Primeiros passos em C: estrutura do programa, `main` e compilacao.
-3. Variaveis, tipos, entrada e saida.
-4. Operadores e expressoes.
-5. Condicionais.
-6. Repeticoes.
-7. Funcoes e decomposicao de problemas.
-8. Vetores e strings.
-9. Ponteiros e gerenciamento de memoria.
-10. Structs e arquivos.
+Para cada exercicio, identifique:
 
-Vamos avancar modulo por modulo, implementando os exercicios somente depois de
-conseguir explicar a logica da solucao.
+1. **Objetivo:** o que o programa precisa resolver?
+2. **Entradas:** quais dados serao fornecidos?
+3. **Saidas:** o que precisa ser apresentado?
+4. **Regras:** como as entradas se transformam na resposta?
+5. **Exemplo manual:** aplique as regras a um caso pequeno, sem computador.
+6. **Algoritmo:** escreva os passos em linguagem comum ou pseudocodigo.
+7. **Testes:** experimente um caso normal e casos de limite.
+
+Se ainda nao conseguimos explicar os passos, ainda nao e hora de traduzir para
+C.
+
+## Exemplo: somar dois numeros
+
+- Entradas: dois numeros, `a` e `b`.
+- Saida: a soma dos numeros.
+- Regra: `soma = a + b`.
+
+Com `a = 4` e `b = 7`, a soma e `11`. Em pseudocodigo:
+
+```text
+ler a
+ler b
+soma <- a + b
+mostrar soma
+```
+
+`ler` e `mostrar` descrevem as acoes sem depender ainda de funcoes de C como
+`scanf` e `printf`.
+
+## Tipos de exercicio
+
+- [Busca](01-busca/): procurar um valor em uma sequencia. Comecaremos pela
+  busca linear, resolvendo primeiro a logica.
+
+Depois que a logica estiver clara, avancaremos para implementar os exercicios
+em C e estudar seus recursos, como variaveis, funcoes e `main`.
