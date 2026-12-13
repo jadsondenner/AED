@@ -1,4 +1,4 @@
-# 01 - Logica e algoritmos
+# 01 - Logica de Programacao
 
 Antes de escolher comandos da linguagem, precisamos entender e descrever a
 solucao do problema. Um programa transforma dados de entrada em resultados de
