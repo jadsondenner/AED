@@ -62,5 +62,5 @@ passo para C, justificando includes, variaveis, funcoes e `main`.
 
 ## Exercicios
 
-- [Busca linear](exercicios/01-busca-linear/): descobrir se um valor aparece
+- [Busca linear](01-busca-linear/): descobrir se um valor aparece
   em uma sequencia, primeiro planejando a solucao sem escrever codigo.
