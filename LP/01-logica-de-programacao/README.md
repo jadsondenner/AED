@@ -59,3 +59,8 @@ Por enquanto, nao escreva codigo C.
 
 Quando a logica estiver clara, podemos escolher um exercicio e traduzir cada
 passo para C, justificando includes, variaveis, funcoes e `main`.
+
+## Exercicios
+
+- [Busca linear](exercicios/01-busca-linear/): descobrir se um valor aparece
+  em uma sequencia, primeiro planejando a solucao sem escrever codigo.
