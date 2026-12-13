@@ -4,6 +4,7 @@ Repositório pessoal para praticar implementação de algoritmos e estruturas de
 
 ## Organizacao
 
+- `pratica-c/`: trilha para aprender programacao em C, comecando pela logica.
 - `AED-I/`: estruturas e algoritmos fundamentais vistos no segundo semestre.
 - `AED-II/`: estruturas e algoritmos mais avancados vistos no terceiro semestre.
 - `templates/exercicio-c/`: modelo para criar um novo exercicio.
