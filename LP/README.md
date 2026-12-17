@@ -43,6 +43,8 @@ mostrar soma
 
 - [Busca](01-busca/): procurar um valor em uma sequencia. Comecaremos pela
   busca linear, resolvendo primeiro a logica.
+- [Includes e bibliotecas](02-includes/): entender para que servem os
+  cabecalhos e como descobrir quais um programa precisa.
 
 Depois que a logica estiver clara, avancaremos para implementar os exercicios
 em C e estudar seus recursos, como variaveis, funcoes e `main`.
