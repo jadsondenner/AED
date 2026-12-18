@@ -45,6 +45,8 @@ mostrar soma
   busca linear, resolvendo primeiro a logica.
 - [Includes e bibliotecas](02-includes/): entender para que servem os
   cabecalhos e como descobrir quais um programa precisa.
+- [Ponteiros](03-ponteiros/): praticar enderecos, desreferenciacao e passagem
+  de ponteiros para funcoes em C.
 
 Depois que a logica estiver clara, avancaremos para implementar os exercicios
 em C e estudar seus recursos, como variaveis, funcoes e `main`.
