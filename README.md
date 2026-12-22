@@ -7,6 +7,7 @@ Repositório pessoal para praticar implementação de algoritmos e estruturas de
 - `LP/`: Logica de Programacao, comecando pela resolucao de problemas antes de escrever codigo.
 - `AED-I/`: estruturas e algoritmos fundamentais vistos no segundo semestre.
 - `AED-II/`: estruturas e algoritmos mais avancados vistos no terceiro semestre.
+- `PAA/`: projeto de algoritmos, provas de corretude e analise de complexidade.
 - `templates/exercicio-c/`: modelo para criar um novo exercicio.
 
 ## Como trabalhar em um exercicio
