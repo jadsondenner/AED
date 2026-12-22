@@ -12,13 +12,19 @@ trilhas, mas aqui o foco sera a analise e a justificativa das escolhas.
 
 ## Organizacao sugerida
 
-- `01-analise-assintotica/`: ordens de crescimento e notacoes `O`, `Omega` e
-  `Theta`.
-- `02-analise-de-algoritmos/`: contagem de operacoes e casos melhor, medio e
-  pior.
-- `03-recurrencias/`: modelagem e resolucao de recorrencias.
-- `04-divisao-e-conquista/`: projeto de solucoes recursivas e analise de custo.
-- `05-corretude/`: invariantes, inducao e provas de corretude.
+1. **Fundamentos de analise:** definir o tamanho da entrada, contar operacoes
+   e estudar ordens de crescimento.
+2. **Analise de algoritmos:** comparar casos melhor, medio e pior e usar as
+   notacoes `O`, `Omega` e `Theta`.
+3. **Recorrencias:** modelar e resolver o custo de algoritmos recursivos.
+4. **Projeto de algoritmos:** estudar divisao e conquista e outras estrategias.
+5. **Corretude:** usar invariantes, inducao e provas para justificar solucoes.
+
+## Primeiro estudo
+
+- [Analisando a busca binaria](01-fundamentos-de-analise/README.md): contar
+  iteracoes, comparar com a busca linear e distinguir o custo da busca do
+  custo total do programa.
 
 ## Convencoes
 
